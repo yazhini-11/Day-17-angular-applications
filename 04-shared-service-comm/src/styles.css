@@ -1,0 +1,11 @@
+﻿body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #05070d; color: #e5e9f5; }
+app-root { display: flex; flex-wrap: wrap; min-height: 100vh; }
+nav { width: 220px; padding: 28px 20px; background: linear-gradient(160deg, #0a1f5c, #000); }
+nav h1 { border-left: 5px solid #3b82f6; padding-left: 12px; }
+main { flex: 1; min-width: 280px; padding: 24px; }
+section { background: #0c1224; border: 2px solid #3b82f6; border-radius: 6px 30px; padding: 4px 24px 16px; margin-bottom: 16px; }
+h2 { color: #60a5fa; }
+.count { font-size: 3rem; margin: 0; }
+input, select, button { padding: 8px 12px; margin: 4px; border: 1px solid #1f2f63; border-radius: 4px 14px; background: #0c1224; color: #fff; }
+button { background: linear-gradient(120deg, #0a1f5c, #3b82f6); cursor: pointer; }
+.danger { background: linear-gradient(120deg, #991b1b, #dc2626); }

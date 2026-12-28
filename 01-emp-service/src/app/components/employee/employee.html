@@ -1,0 +1,27 @@
+﻿<section>
+  <h2>Employees</h2>
+  <input #name placeholder="Name" />
+  <input #dept placeholder="Department" />
+  <button (click)="save(name.value, dept.value); name.value = ''; dept.value = ''">
+    {{ editingId ? 'Update' : 'Add' }}
+  </button>
+
+  <table>
+    <tr><th>Name</th><th>Department</th><th>Actions</th></tr>
+    @for (e of service.getAll(); track e.id) {
+      <tr>
+        <td>{{ e.name }}</td>
+        <td>{{ e.department }}</td>
+        <td>
+          <button (click)="view(e.id)">View</button>
+          <button (click)="editingId = e.id; name.value = e.name; dept.value = e.department">Edit</button>
+          <button class="danger" (click)="remove(e.id)">Delete</button>
+        </td>
+      </tr>
+    }
+  </table>
+
+  @if (selected) {
+    <p>Details: ID {{ selected.id }}, {{ selected.name }}, {{ selected.department }}</p>
+  }
+</section>

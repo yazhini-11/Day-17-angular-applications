@@ -1,0 +1,9 @@
+﻿section { background: #0c1224; border: 2px solid #3b82f6; border-radius: 6px 30px; padding: 24px; overflow-x: auto; }
+h2 { color: #60a5fa; margin-top: 0; }
+input, button { padding: 8px 12px; margin: 4px; border: 1px solid #1f2f63; border-radius: 4px 14px; background: #0c1224; color: #fff; }
+button { background: linear-gradient(120deg, #0a1f5c, #3b82f6); cursor: pointer; }
+.danger { background: linear-gradient(120deg, #991b1b, #dc2626); }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #1f2f63; }
+th { background: #0a1f5c; }
+tr:hover td { background: #3b82f622; }
